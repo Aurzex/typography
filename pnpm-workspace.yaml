@@ -1,5 +1,3 @@
 onlyBuiltDependencies:
-  - esbuild
-  - sharp
-  - simple-git-hooks
-  - swup
+    - sharp
+    - swup
