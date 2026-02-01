@@ -36,7 +36,7 @@
 		"@biomejs/biome": "2.3.12",
 		"@iconify-json/mdi": "^1.2.3",
 		"@types/markdown-it": "^14.1.2",
-		"@types/node": "^22.19.7",
+		"@types/node": "^25.1.0",
 		"@types/sanitize-html": "^2.16.0",
 		"@unocss/preset-attributify": "^66.6.0",
 		"@unocss/reset": "^66.6.0",
